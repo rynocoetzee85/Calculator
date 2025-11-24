@@ -1,0 +1,60 @@
+﻿@using Calculator.App.Models.ViewModels
+
+@model CalculatorViewModel?
+
+<div class="calculator-container">
+
+    <div class="calculator-display">
+        <div>Memory</div>
+        <input id="calc-memory" class="display-box" type="number" value="0" readonly />
+    </div>
+
+    <hr/>
+
+    <div id="calculation-step"></div>
+    <div class="calculator-display">
+        <input id="calc-display" class="display-box" type="number" readonly />
+    </div>
+
+    <div class="memory-buttons button-row">
+        @foreach (var btn in Model?.MemoryButtons ?? [])
+        {
+            <button class="calc-button memory-btn"
+                onclick="onMemoryButtonClick('@btn.Type')">
+                @btn.Label
+            </button>
+        }
+    </div>
+
+    <div class="function-buttons button-row">
+        @foreach (var btn in Model?.FunctionButtons ?? [])
+        {
+            <button class="calc-button function-btn"
+                    onclick="onFunctionButtonClick('@btn.Type')">
+                @btn.Label
+            </button>
+        }
+    </div>
+
+    <div class="numeric-buttons button-grid">
+        @foreach (var number in Model?.NumericButtons ?? [])
+        {
+            <button class="calc-button numeric-btn"
+                    onclick="onNumericButtonClick(@number)">
+                @number
+            </button>
+        }
+    </div>
+
+    <div class="operator-buttons button-column">
+        @foreach (var op in Model?.OperatorButtons ?? [])
+        {
+            <button class="calc-button operator-btn"
+                    onclick="onOperatorButtonClick('@op.Type')">
+                @op.Label
+            </button>
+        }
+    </div>
+</div>
+
+

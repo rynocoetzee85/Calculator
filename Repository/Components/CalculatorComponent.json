@@ -1,0 +1,70 @@
+{
+  "CalculatorComponent": {
+    "MemoryButtons": [
+      {
+        "Type": "MemoryClear",
+        "Label": "MC"
+      },
+      {
+        "Type": "MemoryRecall",
+        "Label": "MR"
+      },
+      {
+        "Type": "MemoryAdd",
+        "Label": "M+"
+      },
+      {
+        "Type": "MemorySubtract",
+        "Label": "M-"
+      }
+    ],
+    "FunctionButtons": [
+      {
+        "Type": "ClearEntry",
+        "Label": "CE"
+      },
+      {
+        "Type": "ClearAll",
+        "Label": "C"
+      },
+      {
+        "Type": "BackSpace",
+        "Label": "<"
+      }
+    ],
+    "NumericButtons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      0
+    ],
+    "OperatorButtons": [
+      {
+        "Type": "Divide",
+        "Label": "/"
+      },
+      {
+        "Type": "Multiply",
+        "Label": "*"
+      },
+      {
+        "Type": "Subtract",
+        "Label": "-"
+      },
+      {
+        "Type": "Add",
+        "Label": "+"
+      },
+      {
+        "Type": "Equals",
+        "Label": "="
+      }
+    ]
+  }
+}
